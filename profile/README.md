@@ -47,14 +47,13 @@
             </details>
             <h2>👀 Job Offers</h2>
             <ul>
-                <li><a href="https://crystallize.com//careers/partner-sales-manager-norway" target="_blank">Partner Sales Manager Norway - remote</a></li>
-                <li><a href="https://crystallize.com//careers/sales-manager-benelux" target="_blank">Sales Manager Benelux</a></li>
+                <li><a href="https://crystallize.com//careers/sales-manager-norway" target="_blank">Sales Manager Norway - remote</a></li>
                 <li><a href="https://crystallize.com//careers/unicorn-designer-developer" target="_blank">Unicorn (Designer + Developer)</a></li>
             </ul>
         </td>
         <td width="50%" valign="top" align="center">
             <h2>🤗 Random Comic</h2>
-            <a href="https://media.crystallize.com/crystallize_marketing/24/2/2/1/crystallize_strip_phoney_joke_251.jpg" target="_blank"><img src="https://media.crystallize.com/crystallize_marketing/24/2/2/1/crystallize_strip_phoney_joke_251.jpg" height="250" alt="Phoney Joke"/></a><br />
+            <a href="https://media.crystallize.com/crystallize_marketing/23/9/23/2/crystallize_strip_seeing_clearly_235.jpg" target="_blank"><img src="https://media.crystallize.com/crystallize_marketing/23/9/23/2/crystallize_strip_seeing_clearly_235.jpg" height="250" alt="Seeing Clearly"/></a><br />
             <h2>🗿 Open Source Libraries</h2>
 
 |  |  |  |
@@ -92,6 +91,6 @@
         </td>
     </tr>
 </table>
-<img align="right" src='https://img.shields.io/badge/Updated on-2026--12--11 00:58:11-green?style=flat-square&labelColor=black' alt='Generated on 2026--12--11 00:58:11'/>
+<img align="right" src='https://img.shields.io/badge/Updated on-2026--12--12 00:58:11-green?style=flat-square&labelColor=black' alt='Generated on 2026--12--12 00:58:11'/>
 
 
